@@ -14,4 +14,4 @@ def fizz_buzz(n: int) -> list[str]:
     return answer
 
 
-print(fizz_buzz(15))
+print(fizz_buzz(5))
